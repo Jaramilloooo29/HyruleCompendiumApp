@@ -1,0 +1,63 @@
+<resources>
+    <!-- Textos generales y descripciones de accesibilidad -->
+    <string name="app_name">Hyrule Compendium</string>
+    <string name="subtitulo_encabezado">The Legend of Zelda</string>
+    <string name="descripcion_regresar">Go back</string>
+    <string name="descripcion_cerrar_sesion">Log out</string>
+    <string name="descripcion_logo_aplicacion">Hyrule Compendium logo</string>
+
+    <!-- Pantalla de inicio de sesion -->
+    <string name="titulo_inicio_sesion">Let\'s get started, adventurer!</string>
+    <string name="subtitulo_inicio_sesion">Alejandro Rodríguez Jaramillo - 320199866</string>
+    <string name="etiqueta_correo">Email</string>
+    <string name="etiqueta_contrasena">Password</string>
+    <string name="boton_entrar_compendio">Enter Compendium</string>
+    <string name="descripcion_alternar_contrasena">Toggle password visibility</string>
+    <string name="descripcion_icono_correo">Email icon</string>
+    <string name="descripcion_icono_contrasena">Password icon</string>
+
+    <!-- Validaciones del formulario de acceso -->
+    <string name="error_correo_vacio">Please enter your email address.</string>
+    <string name="error_correo_invalido">Please enter a valid email format.</string>
+    <string name="error_contrasena_vacia">Please enter your password.</string>
+    <string name="error_credenciales_invalidas">Invalid email or password. Please try again.</string>
+
+    <!-- Pantalla principal -->
+    <string name="saludo_bienvenida">Welcome, %1$s!</string>
+    <string name="titulo_seccion_categorias">Compendium Categories</string>
+    <string name="subtitulo_seccion_categorias">Select a category to inspect Hyrule\'s entries</string>
+
+    <!-- Cinco categorias de la API -->
+    <string name="categoria_criaturas">Creatures</string>
+    <string name="descripcion_categoria_criaturas">Wildlife, horses, birds and fish of Hyrule</string>
+    <string name="categoria_equipamiento">Equipment</string>
+    <string name="descripcion_categoria_equipamiento">Weapons, bows, arrows and shields</string>
+    <string name="categoria_materiales">Materials</string>
+    <string name="descripcion_categoria_materiales">Herbs, fruits, mushrooms and cooking ingredients</string>
+    <string name="categoria_monstruos">Monsters</string>
+    <string name="descripcion_categoria_monstruos">Enemies, guardians and bosses across the realm</string>
+    <string name="categoria_tesoros">Treasure</string>
+    <string name="descripcion_categoria_tesoros">Rare chests and precious ore deposits</string>
+
+    <!-- Listado dinamico por categoria -->
+    <string name="mensaje_cargando_elementos">Loading compendium entries…</string>
+    <string name="mensaje_lista_vacia">No entries found in this category.</string>
+    <string name="descripcion_imagen_elemento">Image of %1$s</string>
+
+    <!-- Pantalla de detalles -->
+    <string name="etiqueta_numero_elemento">No. %1$d</string>
+    <string name="etiqueta_juego_base">Base Game</string>
+    <string name="etiqueta_contenido_dlc">DLC</string>
+    <string name="etiqueta_categoria">Category</string>
+    <string name="etiqueta_descripcion">Description</string>
+    <string name="etiqueta_ubicaciones_comunes">Common Locations</string>
+    <string name="mensaje_sin_ubicaciones">No common locations recorded.</string>
+    <string name="mensaje_sin_descripcion">No description available.</string>
+
+    <!-- Errores de conectividad y API -->
+    <string name="titulo_sin_internet">No Internet Connection</string>
+    <string name="mensaje_sin_internet">Please check your Wi-Fi or mobile data and try again.</string>
+    <string name="titulo_error_conexion">Connection Error</string>
+    <string name="mensaje_error_conexion">Unable to load data from the Hyrule Compendium API.</string>
+    <string name="boton_reintentar">Retry</string>
+</resources>
