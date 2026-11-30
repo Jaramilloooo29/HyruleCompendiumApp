@@ -114,9 +114,14 @@ LoginScreen ──(credenciales válidas)──► HomeScreen ──(categoría)
 
 ## Uso de Inteligencia Artificial
 
-En el desarrollo de este proyecto se utilizó una herramienta de Inteligencia Artificial **Gemini Neon** para definir una paleta de colores en formato hexadecimal acorde con la temática de *The Legend of Zelda* (modo claro y modo oscuro) compatible con Material Design 3, empleada posteriormente en `Color.kt` y `Theme.kt`. Toda la arquitectura, lógica de negocio, consumo de API, navegación y componentes de interfaz fueron implementados a partir de los conocimientos del curso y la documentación técnica citada.
+En el desarrollo de este proyecto se utilizó la herramienta de Inteligencia Artificial **Gemini Neon** exclusivamente para dos tareas de apoyo:
 
-### Consulta realizada y respuesta obtenida
+1. Definir una paleta de colores en formato hexadecimal acorde con la temática de *The Legend of Zelda* (modo claro y modo oscuro) compatible con Material Design 3, empleada posteriormente en `Color.kt` y `Theme.kt`.
+2. Redactar y depurar los comentarios ya existentes dentro del código fuente para obtener descripciones más limpias, breves y directas, sin alterar la implementación.
+
+Toda la arquitectura, lógica de negocio, consumo de API, navegación y componentes de interfaz fueron implementados a partir de los conocimientos del curso y la documentación técnica citada.
+
+### Consulta 1: Paleta de colores temática
 
 **Prompt utilizado:**
 > *"Sugiere una paleta de colores en código hexadecimal para una aplicación Android en Material Design 3 inspirada en la estética de The Legend of Zelda (tonos verde oscuro/jade y dorado), incluyendo colores para fondo, superficies, texto y estados de error tanto en modo claro como en modo oscuro."*
@@ -151,6 +156,22 @@ En el desarrollo de este proyecto se utilizó una herramienta de Inteligencia Ar
 > - Error (`error`): `#F2B8B5` (texto sobre error: `#601410`)
 >
 > **Recomendación de uso:** Desactiva el color dinámico (`dynamicColor`) en el tema principal de Compose para garantizar que la paleta temática se mantenga consistente en cualquier versión de Android.
+
+### Consulta 2: Redacción y limpieza de comentarios existentes
+
+**Prompt utilizado:**
+> *"Mejora la redacción de los comentarios que ya escribí en mis archivos Kotlin para que sean más limpios, breves, directos y concretos, sin numerarlos y sin modificar el código."*
+
+**Respuesta resumida de la IA:**
+> Aquí tienes una versión más concisa y clara de tus comentarios existentes, enfocada únicamente en explicar la intención técnica de cada bloque:
+>
+> - **`RetrofitClient.kt`:** `// Usa TimeUnit para mantener compatibilidad completa con API 24`
+> - **`CompendiumRepository.kt`:** `// Coordina la validación de conectividad, peticiones de red y conversión JSON` y `// Convierte listas directas o categorías divididas en varias listas`
+> - **`CompendiumViewModel.kt`:** `// Consulta la API evitando recargas redundantes si la categoría ya está en memoria`
+> - **`LoginScreen.kt`:** `// Valida campos vacíos, formato de correo y coincidencia de credenciales`
+> - **`AppNavigation.kt`:** `// Elimina el login de la pila para evitar regresar con el botón atrás` y `// Limpia toda la pila al cerrar sesión y vuelve al inicio de sesión`
+>
+> **Recomendación de uso:** Conserva comentarios de una sola línea únicamente en validaciones, decisiones de compatibilidad y manejo de estado, omitiendo explicaciones redundantes sobre código autoexplicativo.
 
 ---
 
